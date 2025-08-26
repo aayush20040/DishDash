@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "357600681899",
+    "project_id": "dishdash-cef32",
+    "storage_bucket": "dishdash-cef32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357600681899:android:0f30d7d8d9767c77dcfcee",
+        "android_client_info": {
+          "package_name": "com.foodapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "357600681899-61pe2fecpelqe4m9pl1tbdidsba4o2f1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.foodapp",
+            "certificate_hash": "40aa3be40061be607806b328b3047763b9c4c4f6"
+          }
+        },
+        {
+          "client_id": "357600681899-cb693juspqtc0prgnsi6j09h5v1kkpki.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjSUNgix3kOPjbDlzyAzPdYKUxEtKcJoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "357600681899-cb693juspqtc0prgnsi6j09h5v1kkpki.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
