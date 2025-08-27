@@ -10,6 +10,8 @@ import Prefrences from '../../screens/auth/Levelsprefallerg/Prefrences'
 import Allergies from "../../screens/auth/Levelsprefallerg/Allergies";
 import Login from "../../screens/auth/Login";
 import SignUp from "../../screens/auth/SignUp";
+import SignUpExtension from "../../screens/auth/SignUpExtension";
+import ForgotPasswordScreen from  "../../screens/auth/ForgotPasswordScreen";
 export default function AuthStack() {
   const Stack = createNativeStackNavigator();
   return (
@@ -21,8 +23,10 @@ export default function AuthStack() {
       <Stack.Screen name={AppRoutes.CookLevel} component={CookLevel} />
       <Stack.Screen name={AppRoutes.Prefrences} component={Prefrences}/>
        <Stack.Screen name={AppRoutes.Allergies} component={Allergies}/>
+       <Stack.Screen name={AppRoutes.ForgotPasswordScreen} component={ForgotPasswordScreen}/>
        <Stack.Screen name={AppRoutes.Login} component={Login}/>
        <Stack.Screen name={AppRoutes.SignUp} component={SignUp}/>
+       <Stack.Screen name={AppRoutes.SignUpExtension} component={SignUpExtension}/>
 
     </Stack.Navigator>
   );

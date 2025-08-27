@@ -140,7 +140,7 @@ const Login = ({navigation}:any) => {
 
                     <Text onPress={()=>handleLogin()} style={{fontFamily:'Poppins-Regular',backgroundColor:'rgba(245, 90, 90, 0.7)',color:'white',paddingHorizontal:wp(25),paddingVertical:hp(1.5),borderRadius:20,alignSelf:'center',marginTop:hp(12)}}>Login</Text>
                     <Text  onPress={()=>navigation.navigate(AppRoutes.SignUp)}style={{fontFamily:'Poppins-Regular',backgroundColor:'rgba(245, 90, 90, 0.7)',color:'white',paddingHorizontal:wp(24),paddingVertical:hp(1.5),borderRadius:20,alignSelf:'center',marginTop:hp(3)}}>Signup</Text>
-                    <Text style={{fontFamily:'Poppins-SemiBold',fontSize:13,paddingTop:hp(8)}}>Forgot Password?</Text>
+                    <Text onPress={()=>navigation.navigate(AppRoutes.ForgotPasswordScreen)} style={{fontFamily:'Poppins-SemiBold',fontSize:13,paddingTop:hp(8)}}>Forgot Password?</Text>
                      <Text style={{fontFamily:'Poppins-Regular',fontSize:9,paddingTop:hp(4)}}>Or SignUp with</Text>
 
                      <View style={{flexDirection:'row',width:'80%',marginTop:hp(2),justifyContent:'space-evenly'}}>

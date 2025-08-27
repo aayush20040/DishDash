@@ -16,7 +16,8 @@ const SignUp = ({ navigation }: any) => {
   const [name, setName] = useState('')
   const [Password, setPassword] = useState('')
   const [visible, setVisible] = useState(false)
-
+const [value, setValue] = useState<string | null>(null);
+const [dob, setDob] = useState('');
   const [Secure, setSecure] = useState(false)
   const [email, setEmail] = useState('')
   const [MobileNumber, setMobileNumber] = useState('+91')
@@ -40,22 +41,13 @@ const SignUp = ({ navigation }: any) => {
         password: Password,
         name: name,
         phoneNumber: MobileNumber,
+        gender:value,
+        DateOFBirth:dob,
+
+
       });
       setVisible(true)
-
-
-      //   navigation.reset({
-      //     index: 0,
-      //     routes: [
-      //       {
-      //         name: "NonAuthStack",
-      //         state: {
-      //           index: 0,
-      //           routes: [{ name: AppRoutes.Dietarypref }],
-      //         },
-      //       },
-      //     ],
-      //   });
+      navigation.navigate(AppRoutes.SignUpExtension);
       dispatch(setAuth(true));
     } catch (error) {
       if (typeof error === "object" && error !== null && "code" in error) {
@@ -176,7 +168,7 @@ const SignUp = ({ navigation }: any) => {
 
             <Text style={{ fontFamily: 'Poppins-Regular', fontSize: 12, marginTop: hp(5) }}>By continuing, you agree to </Text>
             <Text style={{ fontFamily: 'Poppins-SemiBold', fontSize: 12 }}>Terms of Use and<Text> Privacy Policy.</Text></Text>
-            
+
             <Text onPress={() => createUser()} style={{ fontFamily: 'Poppins-Regular', backgroundColor: 'rgba(245, 90, 90, 0.7)', color: 'white', paddingHorizontal: wp(24), paddingVertical: hp(1.5), borderRadius: 20, alignSelf: 'center', marginTop: hp(3) }}>Signup</Text>
             <Text style={{ fontFamily: 'Poppins-Regular', fontSize: 12, marginTop: hp(5) }}>Already Have An Account? <Text style={{ fontFamily: 'Poppins-SemiBold' }} onPress={() => navigation.navigate(AppRoutes.Login)}>Login</Text></Text>
             <SignupSucessModal

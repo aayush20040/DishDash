@@ -10,7 +10,8 @@ export const userDataSlice = createSlice({
         user:{},
         Allergens:[],
         Prefrences:[],
-        appLanguage:strings.english
+        appLanguage:strings.english,
+        image:'',
     },
     reducers: {
         setAuth: (state, action) => {
@@ -30,7 +31,11 @@ export const userDataSlice = createSlice({
         },
         setPrefrences:(state,action)=>{
             state.Prefrences=action.payload;
+        },
+         setImage:(state,action)=>{
+            state.image=action.payload;
         }
+
 
     },
 });
@@ -41,6 +46,7 @@ export const {
     SetAppLanguage,
     setAllergens,
     setPrefrences,
+    setImage,
 
 } = userDataSlice.actions;
 

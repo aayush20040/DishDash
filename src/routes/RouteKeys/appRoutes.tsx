@@ -12,6 +12,8 @@ const AppRoutes = {
     Allergies:'Allergies',
     Login:'Login',
    SignUp:'SignUp',
+   SignUpExtension:'SignUpExtension',
+   ForgotPasswordScreen:'ForgotPasswordScreen'
 
 }
 
